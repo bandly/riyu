@@ -1,0 +1,186 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.questionArea {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.playButton {
+  padding: 24px 48px;
+  font-size: 24px;
+  border: 2px solid #4a90d9;
+  border-radius: 12px;
+  background: #f0f7ff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.playButton:hover {
+  background: #4a90d9;
+  color: white;
+}
+
+.playButton:active {
+  background: #3a7bc8;
+  color: white;
+}
+
+.kanaDisplay {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hiragana {
+  font-size: 64px;
+}
+
+.katakana {
+  font-size: 48px;
+  color: #666;
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.nextButton {
+  margin-top: 24px;
+  padding: 16px 32px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #4a90d9;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.nextButton:hover {
+  background: #3a7bc8;
+}
+
+.nextButton:active {
+  background: #2a6ab8;
+}
+
+.backLink {
+  margin-top: 24px;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 8px;
+}
+
+.backLink:hover {
+  color: #4a90d9;
+}
+
+.resultTitle {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.resultStats {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 32px;
+}
+
+.accuracy {
+  font-weight: bold;
+  color: #4a90d9;
+}
+
+.resultButtons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.restartButton {
+  padding: 16px 32px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #4a90d9;
+  color: white;
+  cursor: pointer;
+}
+
+.backButton {
+  padding: 16px 32px;
+  font-size: 18px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 20px 16px;
+  }
+
+  .questionArea {
+    margin: 24px 0;
+  }
+
+  .playButton {
+    padding: 20px 32px;
+    font-size: 20px;
+  }
+
+  .hiragana {
+    font-size: 48px;
+  }
+
+  .katakana {
+    font-size: 36px;
+  }
+
+  .optionsGrid {
+    gap: 12px;
+  }
+
+  .nextButton {
+    padding: 14px 28px;
+    font-size: 16px;
+  }
+
+  .resultTitle {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .resultStats {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .resultButtons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .restartButton,
+  .backButton {
+    width: 100%;
+    padding: 14px 24px;
+    font-size: 16px;
+  }
+}

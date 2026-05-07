@@ -1,0 +1,53 @@
+.button {
+  padding: 16px 32px;
+  font-size: 24px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 100px;
+}
+
+.button:hover:not(:disabled) {
+  border-color: #4a90d9;
+  background: #f0f7ff;
+}
+
+.button:active:not(:disabled) {
+  background: #e0e8f8;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.correct {
+  padding: 16px 32px;
+  font-size: 24px;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+  background: #e8f5e9;
+  cursor: pointer;
+  min-width: 100px;
+}
+
+.wrong {
+  padding: 16px 32px;
+  font-size: 24px;
+  border: 2px solid #f44336;
+  border-radius: 8px;
+  background: #ffebee;
+  cursor: pointer;
+  min-width: 100px;
+}
+
+@media (max-width: 600px) {
+  .button,
+  .correct,
+  .wrong {
+    padding: 14px 20px;
+    font-size: 20px;
+    min-width: unset;
+  }
+}
